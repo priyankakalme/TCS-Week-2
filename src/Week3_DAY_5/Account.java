@@ -7,6 +7,7 @@ public class Account implements Serializable {
 
     private  int accountNo;
    static private String name;
+
     transient  private  double salary;
 
     public Account(int accountNo, String name, double salary) {
